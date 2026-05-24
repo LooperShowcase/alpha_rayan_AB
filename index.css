@@ -1,0 +1,42 @@
+h1  { color:rgb(242, 255, 3); }
+
+  h2 {color: rgb(0, 0, 0);}
+h3 {color: hwb(176 0% 0%);}
+div {background-color:rgb(144, 143, 143);border:80px ;
+width: 20%;
+height: 300px;
+border-radius: 20px;
+display: inline-block;}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+h2, p {
+  margin: 10px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #333333;
+  display: flex;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover:not(.active) {
+  background-color: #111111;
+}
+
+ul li a.active {
+  background-color: #04AA6D;
+}
+
